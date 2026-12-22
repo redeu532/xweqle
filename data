@@ -1,7 +1,10 @@
 {
   "version": 1,
   "giftCodes": [
-    { "code": "ORNEK2026", "reward": "100 Balens", "until": "2026-12-31" }
+    { "code": "WTL-SMILE94", "reward": "100 Balens", "until": "2026-12-31" },
+    { "code": "WTL-V999", "reward": "100 Balens", "until": "2026-12-31" },
+    { "code": "WTL-V888", "reward": "100 Balens", "until": "2026-12-31" },
+    { "code": "WTL-V777", "reward": "100 Balens", "until": "2026-12-31" }
   ],
   "images": {
     "avatars": {
